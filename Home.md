@@ -13,3 +13,6 @@ Welcome to the shikihimenoniwa_fake wiki!
   - 種地系統 -- 佛心，可以種植作物去愉悅（兌換）指定式姬
   - 百鬼夜行（坐墊系統 -- 全新rogue小遊戲 盡情期待
   - 黃泉 -- 大佬拼練度的爬塔遊戲 難度加好加滿
+
+# DB 相關
+  - [數據設定](https://github.com/Parker-ygfert/shikihimenoniwa_fake/wiki/%E6%95%B8%E6%93%9A%E8%A8%AD%E5%AE%9A)

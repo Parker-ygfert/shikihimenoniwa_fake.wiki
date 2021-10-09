@@ -15,4 +15,4 @@ Welcome to the shikihimenoniwa_fake wiki!
   - 黃泉 -- 大佬拼練度的爬塔遊戲 難度加好加滿
 
 # DB 相關
-  - [數據設定](https://github.com/Parker-ygfert/shikihimenoniwa_fake/wiki/%E6%95%B8%E6%93%9A%E8%A8%AD%E5%AE%9A)
+  - [資料設定](https://github.com/Parker-ygfert/shikihimenoniwa_fake/wiki/%E6%95%B8%E6%93%9A%E8%A8%AD%E5%AE%9A)

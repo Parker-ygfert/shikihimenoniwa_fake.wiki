@@ -21,5 +21,4 @@ Welcome to the shikihimenoniwa_fake wiki!
 
 # DB 相關
   - [資料設定 Hackmd](https://hackmd.io/@nMuhqqCnRo-W7AZ9CGKD1g/HJ85xjevw)
-  - [資料設定](https://github.com/Parker-ygfert/shikihimenoniwa_fake/wiki/%E8%B3%87%E6%96%99%E8%A8%AD%E5%AE%9A)
   - [數值設定](https://docs.google.com/spreadsheets/d/14bGElFVgzCz3j3E-at65ll7DHeZwl87EDe6oXcUUBXc)
